@@ -128,7 +128,7 @@
       ],
       "id": "art_1793912256972",
       "revisor": "",
-      "titulo": "FALTA 1"
+      "titulo": "FALTA 1  -- Posiblemente pase al siguiente número"
     },
     {
       "autor": "María Garcia",
@@ -165,6 +165,17 @@
       "id": "art_1793974394316",
       "revisor": "Ignacio, ...",
       "titulo": "Metalicidad Ford"
+    },
+    {
+      "autor": "Manuel de León y Victor Manuel Jiménez",
+      "column": "sin_asignar",
+      "comentarios": "",
+      "hashtags": [
+        "#vol4n1"
+      ],
+      "id": "art_1795895462699",
+      "revisor": "",
+      "titulo": "Grupiodes"
     }
   ],
   "columns": [
