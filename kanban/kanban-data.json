@@ -26,14 +26,14 @@
     },
     {
       "autor": "Ramon Redbull",
-      "column": "sin_asignar",
+      "column": "asignado",
       "comentarios": "https://t.me/c/1576395526/43932",
       "hashtags": [
         "#vol4n1",
         "#computacion_cuántica"
       ],
       "id": "art_1793828845438",
-      "revisor": "",
+      "revisor": "Ya publicó antes......",
       "titulo": "Conjetura AA"
     },
     {
@@ -45,7 +45,7 @@
         "#polinomios_legendre"
       ],
       "id": "art_1793828890562",
-      "revisor": "(Enriqu)....",
+      "revisor": "(Enrique)....",
       "titulo": "Bessel Legendre"
     },
     {
@@ -131,17 +131,6 @@
       "titulo": "FALTA 1  -- Posiblemente pase al siguiente número"
     },
     {
-      "autor": "María Garcia",
-      "column": "sin_asignar",
-      "comentarios": "",
-      "hashtags": [
-        "#vol4n1"
-      ],
-      "id": "art_1793912293442",
-      "revisor": "",
-      "titulo": "FALTA 2"
-    },
-    {
       "autor": "Varios",
       "column": "sin_asignar",
       "comentarios": "",
@@ -149,7 +138,7 @@
         "#vol4n1"
       ],
       "id": "art_1793912323880",
-      "revisor": "",
+      "revisor": "Miguel Ángel Pérez García-Ortega , Antonio Roberto Martínez Fernández",
       "titulo": "PROBLEMAS"
     },
     {
@@ -178,14 +167,14 @@
       "titulo": "Grupoides"
     },
     {
-      "autor": "María Victoria otero Espinar",
-      "column": "sin_asignar",
+      "autor": "María Victoria Otero Espinar",
+      "column": "asignado",
       "comentarios": "https://t.me/c/1576395526/44767",
       "hashtags": [
         "#vol4n1"
       ],
       "id": "art_1796329688349",
-      "revisor": "",
+      "revisor": "Es la jefa de la RSME. No digo ná y lo digo tó. ",
       "titulo": "Plásmidos"
     }
   ],
